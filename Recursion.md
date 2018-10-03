@@ -1,8 +1,8 @@
-We are starting with recursion programming style. Most commonly used and applied in many DS and Algo programs. Almost 60-70% of programs we are going to cover are written in this style.
+**Recursion** is imp programming style that covers a large number of programs we are going to write.
 
-The first program ( try to write it yourself with recursion technique)
+**First Problem**: return nth Fibonacci number (https://www.mathsisfun.com/numbers/fibonacci-sequence.html). 
 
-Problem: return nth Fibonacci number (https://www.mathsisfun.com/numbers/fibonacci-sequence.html). 
+(try to write it yourself first with recursion technique)
 
 ```
 public int nthFibonacciNumber(int n)
@@ -14,3 +14,9 @@ public int nthFibonacciNumber(int n)
    return nthFibonacciNumber(n-1) + nthFibonacciNumber(n-2);
 }
 ```
+
+****Important things to remember about recursion****
+***
+1. Always need base terminating condition (check example in above code)
+2. It takes stack space to store function call reference. (Detailed video: https://www.youtube.com/watch?v=dxyYP3BSdcQ)
+3. If the base condition is missing or doesn't have a proper terminating condition, a program with throw StackOverflow
