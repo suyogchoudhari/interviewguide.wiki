@@ -6,6 +6,12 @@ Let's focus on some famous sorting algorithms.
 
 ***
 
+
+**Selection Sort**
+1. Simplest in-place sorting algorithm.
+2. Idea is to do `n` iterations and find smallest element in every iteration.
+3. It takes o(n^2) time.
+4. Explaination: https://youtu.be/g-PGLbMth_g
      
 **Quick Sort**
 
@@ -30,3 +36,33 @@ Let's focus on some famous sorting algorithms.
 9. Used in Inversion count problem (https://www.geeksforgeeks.org/counting-inversions/)
 10. In JAVA Collection.sort  uses merge sort for stability reason
 11. External Merge Sort is different (don’t get confused). (e.g Sort 256 Billion 32-bit integers using 16GB memory).
+
+**Insertion Sort**
+1. Another in-place and stable sorting algorithm
+2. Worst case time complexity: O(n^2)
+3. Explaination: https://youtu.be/JU767SDMDvA
+4. Very imp use case of insertion sort: `If data almost sorted and on average each element is not too far from from where it belongs.`
+
+**Heap Sort**
+            
+Need to understand heap data structure first to understand heap sort
+            
+**External sorts**
+            
+So far in all above sorting algorithms, the considerations was data can fit into memory. 
+External sort is about how to sort a file which does not fit into memory.
+
+**Sorting LinkedList**
+1. Sorting LinkedList is not straight forward as sorting array.
+2. Sorting LinkedList by mergeSort (msort is preferred over qsort and why? )
+3. Very imp 2 utility methods in order to sort LinkedList using merge sort
+         How to find mid of LinkedList
+         How to merge two LinkedLists
+4. Merge sort is preferred over quick sort for LinkedList because merge sort doesn’t need random access like qsort.
+ 
+**IMP notes** 
+1. Naive sorting algorithms run in o(n^2) and can be optimized to nlog(n)
+2. Why quick sort outperforms MergeSort and HeapSort
+* * qsort doesn’t require extra space ( actual takes logn space for stack)
+* * even though runtime is n^2 worst case, we can improve it by choosing right pivot
+* * qsort is great at 'locality of references' so its much faster.
