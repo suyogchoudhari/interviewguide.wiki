@@ -1,3 +1,5 @@
+Before we move forward, let's get familiar with this important concept **Big-O-notation**
+
 **Reference material**
 
 * https://www.youtube.com/watch?v=__vX2sjlpXU&vl=en
