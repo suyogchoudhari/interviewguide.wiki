@@ -1,6 +1,10 @@
-From an interview perspective, mostly no one asks to directly write some sorting algorithms, but sorting might be part of problems and interviewer might ask which algorithm you are thinking to use and why.
+From an interview perspective, mostly no one asks to directly write some sorting algorithms. Most of the times sorting is one of the steps to solve the given problem and interviewer might ask which sorting algorithm you are thinking to use and why.
         
-Get some terminologies clear about in-place sorting, Internal and External sorting, stable sorting algorithms (https://www.geeksforgeeks.org/sorting-terminology/)   
+Get some terminologies clear about sorting
+* In-place sorting
+* Internal and External sorting
+* Stable sorting algorithms
+* Reference: https://www.geeksforgeeks.org/sorting-terminology/
 
 Let's focus on some famous sorting algorithms.
 
