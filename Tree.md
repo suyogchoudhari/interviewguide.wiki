@@ -53,7 +53,7 @@ To avoid this, we can balance the tree - https://www.quora.com/Why-do-we-need-a-
 
 _**Red black tree**_: https://www.youtube.com/watch?v=qvZGUFHWChY&t=1s
 
-_**AVL tree**_: https: //www.youtube.com/watch?v=jDM6_TnYIqE
+_**AVL tree**_: https://www.youtube.com/watch?v=jDM6_TnYIqE
 
 Imp program : 
 
