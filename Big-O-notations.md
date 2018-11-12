@@ -1,4 +1,27 @@
-Before we move forward, let's get familiar with this important concept **Big-O-notation**
+Before moving forward, let's get familiar with this important concept **Big-O-notation**
+
+Big O notations
+
+1. **Linear**:
+For the given N elements, it takes N time  (it can be 1N, 2N, 3N..) to compute the result.
+E.g. Find if number exist in given unsorted array.
+
+2. **Logarithmic**:
+log 100 = 2, log 1000 = 3, log 10000 = 4 ...... so on.
+For the given N elements, it takes log N time to compute the result. i.e if N = 100 it takes ~2 units to compute the result
+E.g Find if number exist in given sorted array. (using binary search)
+
+3. **Quadratic**:
+For the given N elements, it takes N^x (x can be 2,3,..) time to compute the result.
+E.g Find if two numbers exist which sums to given number in an unsorted array
+Brute for the method can be two nested loops, which is nothing but N^2 time.
+
+4. **Exponential**:
+For the given N elements, it takes x^N (x can be 2,3,..) time to compute the result. 
+Most DP brute force problems (https://en.wikipedia.org/wiki/Dynamic_programming)
+
+5. **Asymptotic**: 
+https://www.quora.com/What-is-asymptotic-complexity
 
 **Reference material**
 
