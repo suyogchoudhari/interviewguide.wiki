@@ -1,7 +1,7 @@
 **Let's start with very basic terminologies Process and Thread**
 * We can run as many processes we need and as many threads within a process.
 * When I said as many, it fairly depends on what is the capacity of our system.
-* OS kernel manages both Process and Threads.
+* [OS kernerl](https://www.youtube.com/watch?v=mycVSMyShk8) manages bothe th Process and Threads.
 * Simple example the of process is browser app. And all the code in the browser runs within multiple threads.  
 * Here are a couple of videos to understand process and threads
 * https://www.youtube.com/watch?v=WYW_zRF-y-I
@@ -14,7 +14,7 @@
 * That means we have a limited number of cores, but we can create as many threads we need as discussed above.
 * If we have 4 cores and 4 threads running, they can execute code at the same time. Thats parallelism.
 * If we have 4 cores and 8 threads, then only 4 threads can execute few lines of code same time, in between they give other threads   turn to run. This interleave each other functionality is Concurrency.
-* You can also call this interleaving as context switching. Just like when you writing code takes multiple coffee breaks, the thread also takes a break 🙂 
+* You can also call this interleaving as CONTEXT SWITCHING / CS. Just like when you writing code takes multiple coffee breaks, the thread also takes a break 🙂 
 * That mean less threads, less CS. More threads, more CS. More CS, takes more time.
 * Note: Kernel makes the decision of CS and not thread. Thread doesn’t have control over how many instruction they can run when it gets a chance.
 * https://www.youtube.com/watch?v=FChZP09Ba4E
