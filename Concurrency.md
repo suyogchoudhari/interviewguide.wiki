@@ -1,7 +1,7 @@
 **Let's start with very basic terminologies Process and Thread**
 * We can run as many processes we need and as many threads within a process.
 * When I said as many, it fairly depends on what is the capacity of our system.
-* [OS kernel](https://www.youtube.com/watch?v=mycVSMyShk8) manages bothe th Process and Threads.
+* [OS kernel](https://www.youtube.com/watch?v=mycVSMyShk8) manages both the Process and Threads.
 * Simple example the of process is browser app. And all the code in the browser runs within multiple threads.  
 * Here are a couple of videos to understand process and threads
 * https://www.youtube.com/watch?v=WYW_zRF-y-I
