@@ -10,7 +10,7 @@
 * Spend more time to make sure you understood these fundamentals
 
 **Now let's check what is Concurrency vs parallelism**
-* Modern hardware has multiple cores. The standard laptop has 4 cores.
+* Modern hardware has multiple cores i.e. CPUs. The standard laptop has 4 cores.
 * That means we have a limited number of cores, but we can create as many threads we need as discussed above.
 * If we have 4 cores and 4 threads running, they can execute code at the same time. Thats parallelism.
 * If we have 4 cores and 8 threads, then only 4 threads can execute few lines of code same time, in between they give other threads   turn to run. This interleave each other functionality is Concurrency.
