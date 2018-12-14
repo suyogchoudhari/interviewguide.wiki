@@ -9,7 +9,8 @@ Binary Tree: https://www.youtube.com/watch?v=H5JubkIy_p8
 
 Binary Search tree: https://www.youtube.com/watch?v=pYT9F8_LFTM
 
-
+**In the real world, even though HashMap gives O(1) for insert, delete and find elements, there are some situations when BST is used instead of HashMap https://www.geeksforgeeks.org/advantages-of-bst-over-hash-table/**
+ 
 **Muscle memory on following BST things**
 ***
 * Construct BST : search, insert, delete from BST
