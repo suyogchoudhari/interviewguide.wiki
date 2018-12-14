@@ -1,4 +1,4 @@
-A tree is a very imp topic from interview perspective for the following reasons
+Tree is a very imp topic from interview perspective for the following reasons
 1. Variety of programs an interviewer can ask around Tree to judge programming skills.
 2. Most tree programs can be written in less than 15 lines of code and in less than 15 minutes of time, which is a perfect thing for an interview from the time perspective.
 
