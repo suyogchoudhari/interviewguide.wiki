@@ -12,6 +12,8 @@
 * [Concurrency part 2](https://github.com/suyogchoudhari/interviewguide/wiki/Concurrency-part-2)
 * [Concurrency in JAVA](https://github.com/suyogchoudhari/interviewguide/wiki/Concurrency-in-JAVA)
 * [Array](https://github.com/suyogchoudhari/interviewguide/wiki/Array)
+* [Heap](https://github.com/suyogchoudhari/interviewguide/wiki/Heap)
+* [Bitwise operators](https://github.com/suyogchoudhari/interviewguide/wiki/Bitwise-operators)
 * [LinkedList](https://github.com/suyogchoudhari/interviewguide/wiki/LinkedList)
 * [Queue](https://github.com/suyogchoudhari/interviewguide/wiki/Queue)
 * [Graph](https://github.com/suyogchoudhari/interviewguide/wiki/Graph)
