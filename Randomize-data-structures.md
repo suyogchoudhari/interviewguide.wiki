@@ -1,6 +1,7 @@
 **Random Numbers** have a very important significance in computer science.
 
 First, understand the basics of random number generator (https://www.youtube.com/watch?v=fEWigU1dcp8)
+
 **Linear Congruential Generator** (https://www.youtube.com/watch?v=PtEivGPxwAI)
 
 **Randomized Data Structures**	
