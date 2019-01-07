@@ -1,0 +1,24 @@
+**Random Numbers** have a very important significance in computer science.
+
+First, understand the basics of random number generator (https://www.youtube.com/watch?v=fEWigU1dcp8)
+**Linear Congruential Generator** (https://www.youtube.com/watch?v=PtEivGPxwAI)
+
+**Randomized Data Structures**	
+Randomize data structures have simple fundamental - They are based on random numbers. i.e they depend on the high probability that numbers getting generated randomly.
+
+This concept can be used in many places within data structures
+	
+
+    * QuickSort
+		If you recollect, we need to choose pivot element in every recursion call. We can use the random number as a pivot value to avoid worst performing quicksort.
+		
+	* BST
+		BST are useless if they are skewed. That means we have to balance them to get best performance out of it on all operations.
+		There are different ways to balance BST like AVL and RB tree.
+		We can also use random number strategy to make it kind of balance. It know are TREAP data structure (BST + HEAP). (https://www.youtube.com/watch?v=6podLUYinH8)
+		
+	* SkipList
+		SkipList intro - https://www.youtube.com/watch?v=ypod5jeYzAU
+		Randomized skip list - https://www.youtube.com/watch?v=2g9OSRKJuzM (Its little hard to understand, suggest to watch it couple of times)
+		
+**Referece**: https://courses.cs.washington.edu/courses/cse326/01au/lectures/RandomizedDataStructures.ppt
