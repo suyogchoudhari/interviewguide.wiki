@@ -19,7 +19,7 @@
 * [Graph](https://github.com/suyogchoudhari/interviewguide/wiki/Graph)
 * [Dynamic Programming](https://github.com/suyogchoudhari/interviewguide/wiki/Dynamic-Programming)
 * [Probabilistic Data Structures](https://github.com/suyogchoudhari/interviewguide/wiki/Probabilistic-Data-Structures)
-* [Randomized Data Structures](https://github.com/suyogchoudhari/interviewguide/wiki/Randomized-Data-Structures)
+* [Randomized Data Structures](https://github.com/suyogchoudhari/interviewguide/wiki/Randomize-data-structures)
 * [System Design](https://github.com/suyogchoudhari/interviewguide/wiki/System-Design)
 * [OOP](https://github.com/suyogchoudhari/interviewguide/wiki/OOP)
 * [Networking](https://github.com/suyogchoudhari/interviewguide/wiki/Networking)
