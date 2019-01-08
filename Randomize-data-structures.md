@@ -10,7 +10,7 @@ First, understand the basics of random number generator ([reference video](https
 
 Randomize data structures have simple fundamental - They are based on random numbers. i.e they depend on the high probability that numbers getting generated randomly.
 
-This concept can be used in many places within data structures
+The random number concept can be used in `data structures` and `algorithms` to improve them.
 	
 
 * **QuickSort**
